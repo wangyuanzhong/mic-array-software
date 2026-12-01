@@ -1,2 +1,5 @@
 # mic-array-software
-for ota
+
+OTA firmware channel for YJZZ PAD.
+
+Current release: 1.0.34
